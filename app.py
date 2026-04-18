@@ -105,6 +105,6 @@ def done(id):
     return redirect('/')
 
 
-# 🚨 VERY IMPORTANT (this was missing in your code)
+
 if __name__ == "__main__":
     app.run(debug=True)
